@@ -1,7 +1,7 @@
 {
   "id": "seleri-workspace",
   "name": "Seleri Workspace",
-  "version": "2.0.0-rc.4",
+  "version": "2.0.1",
   "minAppVersion": "1.5.0",
   "description": "Local-first collaborative workspace for Obsidian: team profiles, avatars, conservative change-origin authorship tracking, append-only event log, and activity feed.",
   "author": "Seleri",
